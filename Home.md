@@ -13,6 +13,7 @@ Nessa primeira parte colocamos o título do site, sendo ele o nome da empresa, c
 
 ## Arquivo CSS principal
 <img width="614" height="684" alt="image" src="https://github.com/user-attachments/assets/e17abb02-850a-478a-ae5e-c3aa091fad43" />
+<br>
 No arquivo CSS principal nós importamos todos os outros arquivos, pois é ele quem é chamado no HTML. Aqui também é definido a cor de fundo, a margem inicial e a transição da página.
 
 ## Variáveis do Java Script
