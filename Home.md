@@ -25,3 +25,84 @@ Essa Section representa a parte de início do site, onde tem uma frase slogan da
 ### Div PorC
 <img width="1283" height="581" alt="image" src="https://github.com/user-attachments/assets/da0eacd6-9ab6-4de9-912f-59ce401bc882" />
 Essa div contém apenas uma parte que mostra o índice de satisfação dos clientes, quantos projetos foram concluídos e a quantidade de integrantes na nossa equipe.
+
+### Section Soluções
+<img width="1458" height="718" alt="image" src="https://github.com/user-attachments/assets/84e5dbb7-5630-4f73-b244-2c9af7be9c63" />
+<br>
+<br>
+
+
+## Variáveis JS
+<img width="851" height="306" alt="image" src="https://github.com/user-attachments/assets/a7522ff6-6034-4c5b-8a3f-57cb31b57c23" />
+<br>
+Como fizemos um arquivo único para o Java Script, essas são todas as variáveis que vão ser usadas no decorrer do código.
+
+## Menu
+<img width="1573" height="610" alt="image" src="https://github.com/user-attachments/assets/e4eebcbb-1592-4bde-870c-e73c063be93f" />
+<img width="1202" height="553" alt="image" src="https://github.com/user-attachments/assets/ff5a07df-d34e-44f6-aa9e-19fae59420f1" />
+<img width="1322" height="514" alt="image" src="https://github.com/user-attachments/assets/49a5c9e0-e540-4cbb-87ce-771b6e99be60" />
+<br>
+Essa div é responsável pelo menu superior do site, onde tem os links para as partes do site, tem a logo, possui também a parte de mudar o idioma e o tema da página.
+<br>
+Tem um arquivo de CSS só para o menu, para facilitar a manutenção e organização.
+
+
+## Java Script
+<img width="851" height="306" alt="image" src="https://github.com/user-attachments/assets/a7522ff6-6034-4c5b-8a3f-57cb31b57c23" />
+<br>
+Nessa parte do código declaramos as variáveis que usaremos no decorrer dele. O JS foi feito todo em um único arquivo, então aqui temos variáveis para mudança de tema (claro ou escuro), incluindo a imagem de lua ou sol que aparece quando troca o tema, e as variáveis para mudar o idioma.
+<br>
+<br>
+
+### Função de mudança de idiomas
+A parte de mudança de idiomas é um tanto complexa. Primeiramente ela envolve o gerenciamento do estado da div para mudança de idiomas.
+<br>
+<img width="1006" height="178" alt="image" src="https://github.com/user-attachments/assets/0260585c-ed77-40ec-9b35-172e09525d5e" />
+<img width="1272" height="727" alt="image" src="https://github.com/user-attachments/assets/ba645c06-36f7-467e-9633-609b2850b3e3" />
+A primeira foto adiciona evento de click na "divIdiomas", esse evento muda o "estadoIdiomas" e chama a função que está na segunda foto.
+<br>
+A função vai verificar qual o estado atual, vai remover e adicionar as classes, que possuem o código em CSS já definido, e mudar a imagem da seta de acordo com a necessidade do estado. Essa mudança da imagem também verifica se está no modo escuro ou claro, para mudar de forma correta.
+<br>
+<img width="376" height="261" alt="image" src="https://github.com/user-attachments/assets/089487e7-4665-4f5f-a5ff-71735428bab5" />
+<br>
+Esse é o código CSS das classes que são adicionadas. Ele faz a div ficar totalmente visível no topo da página ou ela subir para fora da visão.
+<br>
+Apos clicar na div e fazer ela aparecer para o usuário, vão aparecer os três idiomas que nosso site traduz, português, inglês e mandarim. Quando o cliente clicar em cada um dos idiomas, aparece um sinal de "check" no idioma escolhido e a página é traduzida. Essa mudança no sinal também é feita com JS.
+<br>
+<br>
+<img width="1025" height="418" alt="image" src="https://github.com/user-attachments/assets/c71b5703-9735-4dd1-baeb-f4baf6fbdc86" />
+<img width="976" height="413" alt="image" src="https://github.com/user-attachments/assets/521d6264-fe52-48ab-ae78-0cf38de3e4e7" />
+<img width="991" height="417" alt="image" src="https://github.com/user-attachments/assets/3f61fde5-8919-42cc-9236-51163ac54c7c" />
+<br>
+Cada uma dessas fotos representa o evento de click em cada idioma. Aqui também é adicionado e removido classes pro CSS para que fique visível ou não.
+<br>
+<br>
+<img width="492" height="260" alt="image" src="https://github.com/user-attachments/assets/c0faace7-fe3a-4b72-8721-67bb993626c6" />
+Esse é o código das classes.
+<br>
+<br>
+Por fim, é realizada a tradução de fato. 
+<br>
+<br>
+<img width="799" height="280" alt="image" src="https://github.com/user-attachments/assets/239ea47d-e50c-4a9e-89c2-2b3cb8cc6eb0" />
+<br>
+No código em HTML usamos o "data-translation-key" para criar uma chave de tradução que vai ser manipulada no Java Script.
+<br>
+<br>
+<img width="1251" height="792" alt="image" src="https://github.com/user-attachments/assets/2e16d1a1-ce32-433a-97a7-0a2e932d57f6" />
+<br>
+Essa função funciona selecionando todos os atributos que possuem o "data-translation-key", pegando o idioma escolhido e buscando no array "traducoes" a tradução da chave para o idioma escolhido.
+<br>
+<br>
+<img width="1269" height="756" alt="image" src="https://github.com/user-attachments/assets/8f454257-cb6a-47a7-9ee4-c8c5d08d53dc" />
+<img width="1185" height="659" alt="image" src="https://github.com/user-attachments/assets/d8f762b0-517d-4bf6-9b7a-2e3e06e2b45f" />
+Esse é o funcionamento do array "traducoes". Ele possui o objeto de cada idioma, e dento desse objeto é passado a chave de tradução, e o texto já na língua escolhida. Ai esse texto vai ser inserido por meio de um "innerHTML" na função "aplicarIdioma".
+
+### Função de mudar o tema da página
+Nós implementamos a mudança de tema (escuro ou claro) usando tanto o CSS quanto o JS. O JS foi usado para mudar 
+
+### Função do carrossel do portifólio
+<img width="1228" height="668" alt="image" src="https://github.com/user-attachments/assets/8af6ca8e-47ac-4b0b-bf9f-99a9d6a23b36" />
+<img width="882" height="757" alt="image" src="https://github.com/user-attachments/assets/63e61614-9945-4e2b-b78a-db2a6dc13289" />
+<br>
+Essa função é responsável por fazer o carrossel  do portifólio girar ao clicar no botão. Ela faz isso pegando o item correspondente ao índice atual, obtendo a sua posição horizontal e rolando suavemente ate ela, além disso ela atualiza o estado dos botões para permitir ou não que ele seja clicado mais uma vez.
