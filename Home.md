@@ -6,48 +6,16 @@ Esse site foi desenvolvido usando HTML, CSS e JS, ele é One Page, então só te
 <br>
 <br>
 
-## HTML
+## HTML incial
 <img width="1039" height="272" alt="image" src="https://github.com/user-attachments/assets/51044e22-a874-4ccc-980f-3f86eeab147b" />
 <br>
 Nessa primeira parte colocamos o título do site, sendo ele o nome da empresa, chamamos o arquivo principal do CSS, definimos o idioma da página e o sistema de caractéres.
 
-### Div Topo
-<img width="1573" height="610" alt="image" src="https://github.com/user-attachments/assets/e4eebcbb-1592-4bde-870c-e73c063be93f" />
-<img width="1202" height="553" alt="image" src="https://github.com/user-attachments/assets/ff5a07df-d34e-44f6-aa9e-19fae59420f1" />
-<img width="1322" height="514" alt="image" src="https://github.com/user-attachments/assets/49a5c9e0-e540-4cbb-87ce-771b6e99be60" />
-<br>
-Essa div é responsável pelo menu superior do site, onde tem os links para as partes do site, tem a logo, possui também a parte de mudar o idioma e o tema da página.
+## Arquivo CSS principal
+<img width="614" height="684" alt="image" src="https://github.com/user-attachments/assets/e17abb02-850a-478a-ae5e-c3aa091fad43" />
+No arquivo CSS principal nós importamos todos os outros arquivos, pois é ele quem é chamado no HTML. Aqui também é definido a cor de fundo, a margem inicial e a transição da página.
 
-### Section inicio
-<img width="1519" height="695" alt="image" src="https://github.com/user-attachments/assets/c3eb8685-2e31-404f-86d8-b463d1108154" />
-Essa Section representa a parte de início do site, onde tem uma frase slogan da nossa empresa, o dragão que é um dos nosso símbolos e uma div com as nossas redes sociais, sendo que o ícone da rede é um link "<a>" que direciona para a página da nossa rede social, usamos o 'target="_blank"' para que ele abra em uma nova guia ao invés de ir direto na do site.
-
-### Div PorC
-<img width="1283" height="581" alt="image" src="https://github.com/user-attachments/assets/da0eacd6-9ab6-4de9-912f-59ce401bc882" />
-Essa div contém apenas uma parte que mostra o índice de satisfação dos clientes, quantos projetos foram concluídos e a quantidade de integrantes na nossa equipe.
-
-### Section Soluções
-<img width="1458" height="718" alt="image" src="https://github.com/user-attachments/assets/84e5dbb7-5630-4f73-b244-2c9af7be9c63" />
-<br>
-<br>
-
-
-## Variáveis JS
-<img width="851" height="306" alt="image" src="https://github.com/user-attachments/assets/a7522ff6-6034-4c5b-8a3f-57cb31b57c23" />
-<br>
-Como fizemos um arquivo único para o Java Script, essas são todas as variáveis que vão ser usadas no decorrer do código.
-
-## Menu
-<img width="1573" height="610" alt="image" src="https://github.com/user-attachments/assets/e4eebcbb-1592-4bde-870c-e73c063be93f" />
-<img width="1202" height="553" alt="image" src="https://github.com/user-attachments/assets/ff5a07df-d34e-44f6-aa9e-19fae59420f1" />
-<img width="1322" height="514" alt="image" src="https://github.com/user-attachments/assets/49a5c9e0-e540-4cbb-87ce-771b6e99be60" />
-<br>
-Essa div é responsável pelo menu superior do site, onde tem os links para as partes do site, tem a logo, possui também a parte de mudar o idioma e o tema da página.
-<br>
-Tem um arquivo de CSS só para o menu, para facilitar a manutenção e organização.
-
-
-## Java Script
+## Variáveis do Java Script
 <img width="851" height="306" alt="image" src="https://github.com/user-attachments/assets/a7522ff6-6034-4c5b-8a3f-57cb31b57c23" />
 <br>
 Nessa parte do código declaramos as variáveis que usaremos no decorrer dele. O JS foi feito todo em um único arquivo, então aqui temos variáveis para mudança de tema (claro ou escuro), incluindo a imagem de lua ou sol que aparece quando troca o tema, e as variáveis para mudar o idioma.
@@ -119,7 +87,17 @@ Ao clicar na imagem a função "aplicarTema" aplicar tema é chamada e executa a
 <img width="576" height="725" alt="image" src="https://github.com/user-attachments/assets/d5b0b7c1-07c8-44f8-952c-469898146eb8" />
 Esse é como fica no arquivo CSS, esse código esta localizado no arquivo "escuro.css". Aqui só inverte as cores da página.
 
-### Função do carrossel do portifólio
+### Função de carrossel do portifólio
+<img width="1268" height="587" alt="image" src="https://github.com/user-attachments/assets/4f779a99-de7b-4708-8fc9-5a3f12e5f9e4" />
+<img width="1104" height="613" alt="image" src="https://github.com/user-attachments/assets/0d3c5de7-b0df-45e6-8fc0-bf5490ad52cc" />
+<br>
+Esse é o código de dois dos items do portifólio. O primeiro usa o código padrão dos outros, já o segundo nós fizemos um pouco diferente, adicionamos uma imagem de um projeto bem maior do que a do computador propositalmente, para ajustar e permitir que o usuário de scroll como se estivesse vendo o site na tela de um computador mesmo. Para conferirmos esse aspecto, usamos as seguintes classe no CSS.
+<br>
+<br>
+<img width="778" height="561" alt="image" src="https://github.com/user-attachments/assets/900d34c2-6e43-47ce-b8a3-e0f981d5513b" />
+
+<img width="778" height="561" alt="image" src="https://github.com/user-attachments/assets/5cd6cdab-dd15-4090-a1e4-d8c321f01d17" />
+
 <img width="1228" height="668" alt="image" src="https://github.com/user-attachments/assets/8af6ca8e-47ac-4b0b-bf9f-99a9d6a23b36" />
 <img width="882" height="757" alt="image" src="https://github.com/user-attachments/assets/63e61614-9945-4e2b-b78a-db2a6dc13289" />
 <br>
