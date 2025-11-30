@@ -137,8 +137,7 @@ A parte de mudança de idiomas é um tanto complexa. Primeiramente ela envolve o
 
 ## Transição dos cards de solução
 Essa transição foi feita apenas utilizando HTML e CSS. Foi confeccionada por meio do "hover", propriedade do CSS que muda um elemento quando o mouse passa em cima.
-<br>
-<br>
+
 > **Esse é código em HTML para o card:**
 > <br>
 > <img width="1155" height="648" alt="image" src="https://github.com/user-attachments/assets/83512740-e737-4217-95c8-63e6d05c0b3e" />
@@ -153,3 +152,21 @@ Essa transição foi feita apenas utilizando HTML e CSS. Foi confeccionada por m
 > <img width="826" height="721" alt="image" src="https://github.com/user-attachments/assets/88b19b43-9ebc-4ff9-b16b-51beba70f0ac" />
 > <br>
 > O CSS funciona deixando a parte do card visível ou invisível de acordo com o seu cursor do mouse. Além disso, colocamos um delay na transição para que quando o usuário tirar o mouse de cima, continuar aparecendo por um período de tempo antes de voltar à como ficava antes.
+
+## Transição na parte das ferramentas
+Essa transição também foi feita apenas utilizando HTML e CSS. Foi confeccionada por meio do "hover", propriedade do CSS que muda um elemento quando o mouse passa em cima.
+
+> **Código em HTML:**
+> <br>
+> <img width="1216" height="677" alt="image" src="https://github.com/user-attachments/assets/ee0619a5-9ee4-4e84-8f0e-c51e4b4695b7" />
+> <img width="1126" height="583" alt="image" src="https://github.com/user-attachments/assets/a42e553b-8407-41f6-9cd3-2b8763ef63b5" />
+> <img width="549" height="67" alt="image" src="https://github.com/user-attachments/assets/c51afe23-51a3-424b-86c1-7300206df34c" />
+
+***
+
+> **Código em CSS:**
+> <br>
+> <img width="605" height="766" alt="image" src="https://github.com/user-attachments/assets/1473eaf1-00e3-4149-80c2-6c2bdb7e5cf1" />
+> Nós deixamos as imagens uma do lado da outra com o "display: flex". A "divCarrossel" tem largura de 200% pois ela contém a parte inicial e a parte que aparece com o hover, então ela tem que possuir o dobro do tamanho que deveria se fosse conter apenas uma parte. Ela tem um efeito de transição para deixar um visual melhor no site.
+> <br>
+> Por fim, quando passa o cursor do mouse por cima desse container, ele da um "transform: translateX(-50%);" na "divCarrossel" para mostrar a segunda parte das ferramentas.
