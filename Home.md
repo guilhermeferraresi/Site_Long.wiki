@@ -57,6 +57,11 @@ Nessa parte do código declaramos as variáveis que usaremos no decorrer dele. O
 ### Função de mudança de idiomas
 A parte de mudança de idiomas é um tanto complexa. Primeiramente ela envolve o gerenciamento do estado da div para mudança de idiomas.
 <br>
+<img width="998" height="614" alt="image" src="https://github.com/user-attachments/assets/e24e7d21-d024-4cb9-a5ee-5fd34ef237a2" />
+<br>
+Esse é o código HTML da parte que muda o idioma.
+<br>
+<br>
 <img width="1006" height="178" alt="image" src="https://github.com/user-attachments/assets/0260585c-ed77-40ec-9b35-172e09525d5e" />
 <img width="1272" height="727" alt="image" src="https://github.com/user-attachments/assets/ba645c06-36f7-467e-9633-609b2850b3e3" />
 A primeira foto adiciona evento de click na "divIdiomas", esse evento muda o "estadoIdiomas" e chama a função que está na segunda foto.
@@ -99,7 +104,20 @@ Essa função funciona selecionando todos os atributos que possuem o "data-trans
 Esse é o funcionamento do array "traducoes". Ele possui o objeto de cada idioma, e dento desse objeto é passado a chave de tradução, e o texto já na língua escolhida. Ai esse texto vai ser inserido por meio de um "innerHTML" na função "aplicarIdioma".
 
 ### Função de mudar o tema da página
-Nós implementamos a mudança de tema (escuro ou claro) usando tanto o CSS quanto o JS. O JS foi usado para mudar 
+Nós implementamos a mudança de tema (escuro ou claro) usando tanto o CSS quanto o JS. O JS foi usado para mudar as imagens adicionando no caminho delas "-escuro.png" ou "-claro.png"
+<br>
+<br>
+<img width="1005" height="592" alt="image" src="https://github.com/user-attachments/assets/d819c4cf-277e-421e-90a7-fe33f184ee78" />
+<br>
+Essa mudança é feita ao clicar no ícone de lua ou sol que se encontra no menu do site.
+<img width="618" height="41" alt="image" src="https://github.com/user-attachments/assets/4069fa93-6bea-46db-a9eb-0851fc5cb962" />
+<img width="855" height="190" alt="image" src="https://github.com/user-attachments/assets/9cc34d28-9c58-47e4-90c7-a9c933ede332" />
+<br>
+Ao clicar na imagem a função "aplicarTema" aplicar tema é chamada e executa a mudança das imagens e adiciona um "modo-escuro" na classe do body, que vai mudar a cor da página.
+<br>
+<br>
+<img width="576" height="725" alt="image" src="https://github.com/user-attachments/assets/d5b0b7c1-07c8-44f8-952c-469898146eb8" />
+Esse é como fica no arquivo CSS, esse código esta localizado no arquivo "escuro.css". Aqui só inverte as cores da página.
 
 ### Função do carrossel do portifólio
 <img width="1228" height="668" alt="image" src="https://github.com/user-attachments/assets/8af6ca8e-47ac-4b0b-bf9f-99a9d6a23b36" />
