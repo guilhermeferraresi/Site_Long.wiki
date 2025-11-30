@@ -167,6 +167,7 @@ Essa transição também foi feita apenas utilizando HTML e CSS. Foi confecciona
 > **Código em CSS:**
 > <br>
 > <img width="605" height="766" alt="image" src="https://github.com/user-attachments/assets/1473eaf1-00e3-4149-80c2-6c2bdb7e5cf1" />
+> <br>
 > Nós deixamos as imagens uma do lado da outra com o "display: flex". A "divCarrossel" tem largura de 200% pois ela contém a parte inicial e a parte que aparece com o hover, então ela tem que possuir o dobro do tamanho que deveria se fosse conter apenas uma parte. Ela tem um efeito de transição para deixar um visual melhor no site.
 > <br>
 > Por fim, quando passa o cursor do mouse por cima desse container, ele da um "transform: translateX(-50%);" na "divCarrossel" para mostrar a segunda parte das ferramentas.
