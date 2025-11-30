@@ -86,18 +86,22 @@ A parte de mudança de idiomas é um tanto complexa. Primeiramente ela envolve o
 
 
 ## Função de mudar o tema da página
-> Nós implementamos a mudança de tema (escuro ou claro) usando tanto o CSS quanto o JS. O JS foi usado para mudar as imagens adicionando no caminho delas "-escuro.png" ou "-claro.png"
+> **Nós implementamos a mudança de tema (escuro ou claro) usando tanto o CSS quanto o JS. O JS foi usado para mudar as imagens adicionando no caminho delas "-escuro.png" ou "-claro.png"**
 > <br>
 > <br>
 > <img width="1005" height="592" alt="image" src="https://github.com/user-attachments/assets/d819c4cf-277e-421e-90a7-fe33f184ee78" />
 
 > ***
 
-> Essa mudança é feita ao clicar no ícone de lua ou sol que se encontra no menu do site:
+> **Essa mudança é feita ao clicar no ícone de lua ou sol que se encontra no menu do site:**
 > <img width="618" height="41" alt="image" src="https://github.com/user-attachments/assets/4069fa93-6bea-46db-a9eb-0851fc5cb962" />
+
+***
+
+> **Ao clicar na imagem a função "aplicarTema" aplicar tema é chamada e executa a mudança das imagens e adiciona um "modo-escuro" na classe do body, que vai mudar a cor da página.**
 > <img width="855" height="190" alt="image" src="https://github.com/user-attachments/assets/9cc34d28-9c58-47e4-90c7-a9c933ede332" />
 > <br>
-> Ao clicar na imagem a função "aplicarTema" aplicar tema é chamada e executa a mudança das imagens e adiciona um "modo-escuro" na classe do body, que vai mudar a cor da página.
+
 
 > ***
 
