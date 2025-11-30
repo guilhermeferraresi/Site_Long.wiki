@@ -95,9 +95,8 @@ Esse é o código de dois dos items do portifólio. O primeiro usa o código pad
 <br>
 <br>
 <img width="778" height="561" alt="image" src="https://github.com/user-attachments/assets/900d34c2-6e43-47ce-b8a3-e0f981d5513b" />
-
-<img width="778" height="561" alt="image" src="https://github.com/user-attachments/assets/5cd6cdab-dd15-4090-a1e4-d8c321f01d17" />
-
+<br>
+<br>
 <img width="1228" height="668" alt="image" src="https://github.com/user-attachments/assets/8af6ca8e-47ac-4b0b-bf9f-99a9d6a23b36" />
 <img width="882" height="757" alt="image" src="https://github.com/user-attachments/assets/63e61614-9945-4e2b-b78a-db2a6dc13289" />
 <br>
