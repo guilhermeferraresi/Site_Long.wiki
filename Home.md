@@ -94,12 +94,13 @@ Esse é como fica no arquivo CSS, esse código esta localizado no arquivo "escur
 > <br>
 > Esse é o código de dois dos items do portifólio. O primeiro usa o código padrão dos outros, já o segundo nós fizemos um pouco diferente, adicionamos uma imagem de um projeto bem maior do que a do computador propositalmente, para ajustar e permitir que o usuário de scroll como se estivesse vendo o site na tela de um computador mesmo. 
 <br>
+
 ***
 
 > CSS
 > Para conferirmos esse aspecto, usamos as seguintes classe no CSS.
-<br>
-<br>
+> <br>
+> <br>
 > <img width="778" height="561" alt="image" src="https://github.com/user-attachments/assets/900d34c2-6e43-47ce-b8a3-e0f981d5513b" />
 <br>
 <br>
