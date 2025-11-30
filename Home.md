@@ -88,16 +88,21 @@ Ao clicar na imagem a função "aplicarTema" aplicar tema é chamada e executa a
 Esse é como fica no arquivo CSS, esse código esta localizado no arquivo "escuro.css". Aqui só inverte as cores da página.
 
 ### Função de carrossel do portifólio
-<img width="1268" height="587" alt="image" src="https://github.com/user-attachments/assets/4f779a99-de7b-4708-8fc9-5a3f12e5f9e4" />
-<img width="1104" height="613" alt="image" src="https://github.com/user-attachments/assets/0d3c5de7-b0df-45e6-8fc0-bf5490ad52cc" />
+> HTML
+> <img width="1268" height="587" alt="image" src="https://github.com/user-attachments/assets/4f779a99-de7b-4708-8fc9-5a3f12e5f9e4" />
+> <img width="1104" height="613" alt="image" src="https://github.com/user-attachments/assets/0d3c5de7-b0df-45e6-8fc0-bf5490ad52cc" />
+> <br>
+> Esse é o código de dois dos items do portifólio. O primeiro usa o código padrão dos outros, já o segundo nós fizemos um pouco diferente, adicionamos uma imagem de um projeto bem maior do que a do computador propositalmente, para ajustar e permitir que o usuário de scroll como se estivesse vendo o site na tela de um computador mesmo. 
 <br>
-Esse é o código de dois dos items do portifólio. O primeiro usa o código padrão dos outros, já o segundo nós fizemos um pouco diferente, adicionamos uma imagem de um projeto bem maior do que a do computador propositalmente, para ajustar e permitir que o usuário de scroll como se estivesse vendo o site na tela de um computador mesmo. Para conferirmos esse aspecto, usamos as seguintes classe no CSS.
+> CSS
+> Para conferirmos esse aspecto, usamos as seguintes classe no CSS.
+> <br>
+> <br>
+> <img width="778" height="561" alt="image" src="https://github.com/user-attachments/assets/900d34c2-6e43-47ce-b8a3-e0f981d5513b" />
 <br>
 <br>
-<img width="778" height="561" alt="image" src="https://github.com/user-attachments/assets/900d34c2-6e43-47ce-b8a3-e0f981d5513b" />
-<br>
-<br>
-<img width="1228" height="668" alt="image" src="https://github.com/user-attachments/assets/8af6ca8e-47ac-4b0b-bf9f-99a9d6a23b36" />
-<img width="882" height="757" alt="image" src="https://github.com/user-attachments/assets/63e61614-9945-4e2b-b78a-db2a6dc13289" />
-<br>
-Essa função é responsável por fazer o carrossel  do portifólio girar ao clicar no botão. Ela faz isso pegando o item correspondente ao índice atual, obtendo a sua posição horizontal e rolando suavemente ate ela, além disso ela atualiza o estado dos botões para permitir ou não que ele seja clicado mais uma vez.
+> JS
+> <img width="1228" height="668" alt="image" src="https://github.com/user-attachments/assets/8af6ca8e-47ac-4b0b-bf9f-99a9d6a23b36" />
+> <img width="882" height="757" alt="image" src="https://github.com/user-attachments/assets/63e61614-9945-4e2b-b78a-db2a6dc13289" />
+> <br>
+> Essa função é responsável por fazer o carrossel  do portifólio girar ao clicar no botão. Ela faz isso pegando o item correspondente ao índice atual, obtendo a sua posição horizontal e rolando suavemente ate ela, além disso ela atualiza o estado dos botões para permitir ou não que ele seja clicado mais uma vez.
