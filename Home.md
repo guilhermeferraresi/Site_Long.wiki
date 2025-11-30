@@ -1,4 +1,4 @@
-# Documentação do site da Lón
+# Documentação do site da Lóng Technology
 
 Esse site foi desenvolvido usando HTML, CSS e JS. Ele é One Page, então só tem um arquivo HTML. Todo o Java Script a gente usou em um mesmo arquivo. Já o CSS foi separado em diferentes arquivos, para melhor organização, cada um representando uma parte do site.
 <br>
