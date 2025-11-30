@@ -40,6 +40,7 @@ A parte de mudança de idiomas é um tanto complexa. Primeiramente ela envolve o
 ***
 
 > **Esse é o código CSS das classes que são adicionadas:**
+> <br>
 > <img width="376" height="261" alt="image" src="https://github.com/user-attachments/assets/089487e7-4665-4f5f-a5ff-71735428bab5" />
 > <br>
 > Ele faz a div ficar totalmente visível no topo da página ou ela subir para fora da visão.
@@ -60,26 +61,28 @@ A parte de mudança de idiomas é um tanto complexa. Primeiramente ela envolve o
 ***
 
 > **Esse é o código das classes.**
+> <br>
 > <img width="492" height="260" alt="image" src="https://github.com/user-attachments/assets/c0faace7-fe3a-4b72-8721-67bb993626c6" />
 
 ***
 
-Por fim, é realizada a tradução de fato. 
-<br>
-<br>
-<img width="799" height="280" alt="image" src="https://github.com/user-attachments/assets/239ea47d-e50c-4a9e-89c2-2b3cb8cc6eb0" />
-<br>
-No código em HTML usamos o "data-translation-key" para criar uma chave de tradução que vai ser manipulada no Java Script.
-<br>
-<br>
-<img width="1251" height="792" alt="image" src="https://github.com/user-attachments/assets/2e16d1a1-ce32-433a-97a7-0a2e932d57f6" />
-<br>
-Essa função funciona selecionando todos os atributos que possuem o "data-translation-key", pegando o idioma escolhido e buscando no array "traducoes" a tradução da chave para o idioma escolhido.
-<br>
-<br>
-<img width="1269" height="756" alt="image" src="https://github.com/user-attachments/assets/8f454257-cb6a-47a7-9ee4-c8c5d08d53dc" />
-<img width="1185" height="659" alt="image" src="https://github.com/user-attachments/assets/d8f762b0-517d-4bf6-9b7a-2e3e06e2b45f" />
-Esse é o funcionamento do array "traducoes". Ele possui o objeto de cada idioma, e dento desse objeto é passado a chave de tradução, e o texto já na língua escolhida. Ai esse texto vai ser inserido por meio de um "innerHTML" na função "aplicarIdioma".
+> Por fim, é realizada a tradução de fato. 
+> <br>
+> **No código em HTML usamos o "data-translation-key" para criar uma chave de tradução que vai ser manipulada no Java Script**
+> <br>
+> <img width="799" height="280" alt="image" src="https://github.com/user-attachments/assets/239ea47d-e50c-4a9e-89c2-2b3cb8cc6eb0" />
+> <br>
+> <br>
+> Essa função funciona selecionando todos os atributos que possuem o "data-translation-key", pegando o idioma escolhido e buscando no array "traducoes" a tradução da chave para o idioma escolhido
+> <br>
+> <img width="1251" height="792" alt="image" src="https://github.com/user-attachments/assets/2e16d1a1-ce32-433a-97a7-0a2e932d57f6" />
+> <br>
+> <br>
+> Esse é o funcionamento do array "traducoes". Ele possui o objeto de cada idioma, e dento desse objeto é passado a chave de tradução, e o texto já na língua escolhida. Ai esse texto vai ser inserido por meio de um "innerHTML" na função "aplicarIdioma"
+> <br>
+> <img width="1269" height="756" alt="image" src="https://github.com/user-attachments/assets/8f454257-cb6a-47a7-9ee4-c8c5d08d53dc" />
+> <img width="1185" height="659" alt="image" src="https://github.com/user-attachments/assets/d8f762b0-517d-4bf6-9b7a-2e3e06e2b45f" />
+
 
 ## Função de mudar o tema da página
 Nós implementamos a mudança de tema (escuro ou claro) usando tanto o CSS quanto o JS. O JS foi usado para mudar as imagens adicionando no caminho delas "-escuro.png" ou "-claro.png"
