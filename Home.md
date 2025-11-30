@@ -134,3 +134,22 @@ A parte de mudança de idiomas é um tanto complexa. Primeiramente ela envolve o
 > <img width="882" height="757" alt="image" src="https://github.com/user-attachments/assets/63e61614-9945-4e2b-b78a-db2a6dc13289" />
 > <br>
 > Essa função é responsável por fazer o carrossel  do portifólio girar ao clicar no botão. Ela faz isso pegando o item correspondente ao índice atual, obtendo a sua posição horizontal e rolando suavemente ate ela, além disso ela atualiza o estado dos botões para permitir ou não que ele seja clicado mais uma vez.
+
+## Transição dos cards de solução
+Essa transição foi feita apenas utilizando HTML e CSS. Foi confeccionada por meio do "hover", propriedade do CSS que muda um elemento quando o mouse passa em cima.
+<br>
+<br>
+> **Esse é código em HTML para o card:**
+> <br>
+> <img width="1155" height="648" alt="image" src="https://github.com/user-attachments/assets/83512740-e737-4217-95c8-63e6d05c0b3e" />
+> <img width="1163" height="411" alt="image" src="https://github.com/user-attachments/assets/a99a8ba2-f267-4ed3-b311-e3155ff2283c" />
+> <br>
+> O código do card é dividido em duas divs, "conteudoAntes", que representa a parte que vai aparecer normalmente, e "conteudoHover", que vai aparecer apenas quando passar o mouse em cima.
+
+***
+
+> **Código em CSS para o card:**
+> <br>
+> <img width="826" height="721" alt="image" src="https://github.com/user-attachments/assets/88b19b43-9ebc-4ff9-b16b-51beba70f0ac" />
+> <br>
+> O CSS funciona deixando a parte do card visível ou invisível de acordo com o seu cursor do mouse. Além disso, colocamos um delay na transição para que quando o usuário tirar o mouse de cima, continuar aparecendo por um período de tempo antes de voltar à como ficava antes.
