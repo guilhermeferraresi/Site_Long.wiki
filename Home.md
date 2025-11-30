@@ -22,38 +22,48 @@ Nessa parte do código declaramos as variáveis que usaremos no decorrer dele. O
 <br>
 <br>
 
-### Função de mudança de idiomas
+## Função de mudança de idiomas
 A parte de mudança de idiomas é um tanto complexa. Primeiramente ela envolve o gerenciamento do estado da div para mudança de idiomas.
 <br>
-<img width="998" height="614" alt="image" src="https://github.com/user-attachments/assets/e24e7d21-d024-4cb9-a5ee-5fd34ef237a2" />
-<br>
-Esse é o código HTML da parte que muda o idioma.
-<br>
-<br>
-<img width="1006" height="178" alt="image" src="https://github.com/user-attachments/assets/0260585c-ed77-40ec-9b35-172e09525d5e" />
-<img width="1272" height="727" alt="image" src="https://github.com/user-attachments/assets/ba645c06-36f7-467e-9633-609b2850b3e3" />
-A primeira foto adiciona evento de click na "divIdiomas", esse evento muda o "estadoIdiomas" e chama a função que está na segunda foto.
-<br>
-A função vai verificar qual o estado atual, vai remover e adicionar as classes, que possuem o código em CSS já definido, e mudar a imagem da seta de acordo com a necessidade do estado. Essa mudança da imagem também verifica se está no modo escuro ou claro, para mudar de forma correta.
-<br>
-<img width="376" height="261" alt="image" src="https://github.com/user-attachments/assets/089487e7-4665-4f5f-a5ff-71735428bab5" />
-<br>
-Esse é o código CSS das classes que são adicionadas. Ele faz a div ficar totalmente visível no topo da página ou ela subir para fora da visão.
-<br>
-Apos clicar na div e fazer ela aparecer para o usuário, vão aparecer os três idiomas que nosso site traduz, português, inglês e mandarim. Quando o cliente clicar em cada um dos idiomas, aparece um sinal de "check" no idioma escolhido e a página é traduzida. Essa mudança no sinal também é feita com JS.
-<br>
-<br>
-<img width="1025" height="418" alt="image" src="https://github.com/user-attachments/assets/c71b5703-9735-4dd1-baeb-f4baf6fbdc86" />
-<img width="976" height="413" alt="image" src="https://github.com/user-attachments/assets/521d6264-fe52-48ab-ae78-0cf38de3e4e7" />
-<img width="991" height="417" alt="image" src="https://github.com/user-attachments/assets/3f61fde5-8919-42cc-9236-51163ac54c7c" />
-<br>
-Cada uma dessas fotos representa o evento de click em cada idioma. Aqui também é adicionado e removido classes pro CSS para que fique visível ou não.
-<br>
-<br>
-<img width="492" height="260" alt="image" src="https://github.com/user-attachments/assets/c0faace7-fe3a-4b72-8721-67bb993626c6" />
-Esse é o código das classes.
-<br>
-<br>
+> **Esse é o código HTML da parte que muda o idioma:**
+> <img width="998" height="614" alt="image" src="https://github.com/user-attachments/assets/e24e7d21-d024-4cb9-a5ee-5fd34ef237a2" />
+
+***
+
+> **Aqui, adicionamos o evento de click na "divIdiomas", esse evento muda o "estadoIdiomas" e chama a função que está na segunda foto.**
+> <img width="1006" height="178" alt="image" src="https://github.com/user-attachments/assets/0260585c-ed77-40ec-9b35-172e09525d5e" />
+> <br>
+> <br>
+> A função vai verificar qual o estado atual, vai remover e adicionar as classes, que possuem o código em CSS já definido, e mudar a imagem da seta de acordo com a necessidade do estado. Essa mudança da imagem também verifica se está no modo escuro ou claro, para mudar de forma correta.
+> <img width="1272" height="727" alt="image" src="https://github.com/user-attachments/assets/ba645c06-36f7-467e-9633-609b2850b3e3" />
+
+***
+
+> **Esse é o código CSS das classes que são adicionadas:**
+> <img width="376" height="261" alt="image" src="https://github.com/user-attachments/assets/089487e7-4665-4f5f-a5ff-71735428bab5" />
+> <br>
+> Ele faz a div ficar totalmente visível no topo da página ou ela subir para fora da visão.
+> <br>
+> Apos clicar na div e fazer ela aparecer para o usuário, vão aparecer os três idiomas que nosso site traduz, português, inglês e mandarim. Quando o cliente clicar em cada um dos idiomas, aparece um sinal de "check" no idioma escolhido e a página é traduzida. Essa mudança no sinal também é feita com 
+
+***
+
+> **JS.**
+> <br>
+> <br>
+> <img width="1025" height="418" alt="image" src="https://github.com/user-attachments/assets/c71b5703-9735-4dd1-baeb-f4baf6fbdc86" />
+> <img width="976" height="413" alt="image" src="https://github.com/user-attachments/assets/521d6264-fe52-48ab-ae78-0cf38de3e4e7" />
+> <img width="991" height="417" alt="image" src="https://github.com/user-attachments/assets/3f61fde5-8919-42cc-9236-51163ac54c7c" />
+> <br>
+> Cada uma dessas fotos representa o evento de click em cada idioma. Aqui também é adicionado e removido classes pro CSS para que fique visível ou não.
+
+***
+
+> **Esse é o código das classes.**
+> <img width="492" height="260" alt="image" src="https://github.com/user-attachments/assets/c0faace7-fe3a-4b72-8721-67bb993626c6" />
+
+***
+
 Por fim, é realizada a tradução de fato. 
 <br>
 <br>
@@ -71,7 +81,7 @@ Essa função funciona selecionando todos os atributos que possuem o "data-trans
 <img width="1185" height="659" alt="image" src="https://github.com/user-attachments/assets/d8f762b0-517d-4bf6-9b7a-2e3e06e2b45f" />
 Esse é o funcionamento do array "traducoes". Ele possui o objeto de cada idioma, e dento desse objeto é passado a chave de tradução, e o texto já na língua escolhida. Ai esse texto vai ser inserido por meio de um "innerHTML" na função "aplicarIdioma".
 
-### Função de mudar o tema da página
+## Função de mudar o tema da página
 Nós implementamos a mudança de tema (escuro ou claro) usando tanto o CSS quanto o JS. O JS foi usado para mudar as imagens adicionando no caminho delas "-escuro.png" ou "-claro.png"
 <br>
 <br>
@@ -87,7 +97,7 @@ Ao clicar na imagem a função "aplicarTema" aplicar tema é chamada e executa a
 <img width="576" height="725" alt="image" src="https://github.com/user-attachments/assets/d5b0b7c1-07c8-44f8-952c-469898146eb8" />
 Esse é como fica no arquivo CSS, esse código esta localizado no arquivo "escuro.css". Aqui só inverte as cores da página.
 
-### Função de carrossel do portifólio
+## Função de carrossel do portifólio
 > HTML
 > <img width="1268" height="587" alt="image" src="https://github.com/user-attachments/assets/4f779a99-de7b-4708-8fc9-5a3f12e5f9e4" />
 > <img width="1104" height="613" alt="image" src="https://github.com/user-attachments/assets/0d3c5de7-b0df-45e6-8fc0-bf5490ad52cc" />
