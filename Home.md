@@ -97,7 +97,8 @@ Esse é como fica no arquivo CSS, esse código esta localizado no arquivo "escur
 ***
 
 > CSS
-> Para conferirmos esse aspecto, usamos as seguintes classe no CSS.
+> <br>
+> Para conferirmos esse aspecto, usamos as seguintes classe no CSS:
 > <br>
 > <br>
 > <img width="778" height="561" alt="image" src="https://github.com/user-attachments/assets/900d34c2-6e43-47ce-b8a3-e0f981d5513b" />
