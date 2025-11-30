@@ -66,14 +66,15 @@ A parte de mudança de idiomas é um tanto complexa. Primeiramente ela envolve o
 
 ***
 
-> Por fim, é realizada a tradução de fato. 
+> **Por fim, é realizada a tradução de fato.**
 > <br>
-> **No código em HTML usamos o "data-translation-key" para criar uma chave de tradução que vai ser manipulada no Java Script**
+> No código em HTML usamos o "data-translation-key" para criar uma chave de tradução que vai ser manipulada no Java Script
 > <br>
 > <img width="799" height="280" alt="image" src="https://github.com/user-attachments/assets/239ea47d-e50c-4a9e-89c2-2b3cb8cc6eb0" />
-> <br>
-> <br>
-> Essa função funciona selecionando todos os atributos que possuem o "data-translation-key", pegando o idioma escolhido e buscando no array "traducoes" a tradução da chave para o idioma escolhido
+
+***
+
+> **Essa função funciona selecionando todos os atributos que possuem o "data-translation-key", pegando o idioma escolhido e buscando no array "traducoes" a tradução da chave para o idioma escolhido**
 > <br>
 > <img width="1251" height="792" alt="image" src="https://github.com/user-attachments/assets/2e16d1a1-ce32-433a-97a7-0a2e932d57f6" />
 > <br>
