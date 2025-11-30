@@ -2,7 +2,7 @@
 
 <img width="298" height="563" alt="image" src="https://github.com/user-attachments/assets/76701ff5-7acd-4982-89d4-fb93fd8bd262" />
 <br>
-Esse site foi desenvolvido usando HTML, CSS e JS, ele é One Page, então só tem um arquivo HTML, todo o Java Script a gente usou em um mesmo arquivo, já o CSS foi separado em diferentes arquivos, para melhor organização, cada um representando uma parte do site.
+Esse site foi desenvolvido usando HTML, CSS e JS. Ele é One Page, então só tem um arquivo HTML. Todo o Java Script a gente usou em um mesmo arquivo. Já o CSS foi separado em diferentes arquivos, para melhor organização, cada um representando uma parte do site.
 <br>
 <br>
 
